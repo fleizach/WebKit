@@ -1,0 +1,17 @@
+This test ensures that the aria-current state of a container is exposed on its non-control children, while controls and links inside it keep their own state.
+
+PASS: shippingText.currentStateValue === 'step'
+PASS: accessibilityController.accessibleElementById('cart-item').childAtIndex(0).currentStateValue === 'false'
+PASS: accessibilityController.accessibleElementById('payment-item').childAtIndex(0).currentStateValue === 'false'
+PASS: accessibilityController.accessibleElementById('link-in-current-item').currentStateValue === 'false'
+PASS: accessibilityController.accessibleElementById('button-in-current-container').currentStateValue === 'false'
+PASS: shippingText.currentStateValue === 'false'
+
+PASS successfullyParsed is true
+
+TEST COMPLETE
+Cart Review
+Shipping Information
+Payment
+Home
+Button
